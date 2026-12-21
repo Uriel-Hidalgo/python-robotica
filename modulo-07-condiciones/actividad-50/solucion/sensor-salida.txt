@@ -1,0 +1,6 @@
+Distancia 5 cm
+atras
+Distancia 20 cm
+lento
+Distancia 50 cm
+adelante
